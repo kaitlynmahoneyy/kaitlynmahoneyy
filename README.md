@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I’m Kaitlyn 👋
 
-<!--
-**kaitlynmahoneyy/kaitlynmahoneyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a 2nd-year Ph.D. student in Environmental Engineering at the University of Connecticut, focused on computational air pollution monitoring and urban ozone formation.
 
-Here are some ideas to get you started:
+**Program / Course**
+- Ph.D. in Environmental Engineering, UConn  
+- Currently taking: OPIM 5512 – Data Science Using Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Skills I’m building this semester**
+- Python programming for data analysis and visualization  
+- Implementing and evaluating machine learning models   
+- Hoping to applying data science methods to air quality problems  
+
+**Fun fact**
+- When I’m not coding or modeling ozone, I’m coaching soccer or hanging out with my Bernedoodle, Harley ⚽🐶
